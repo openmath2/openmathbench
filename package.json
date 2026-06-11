@@ -1,0 +1,22 @@
+{
+  "name": "@openmath/openmathbench",
+  "version": "0.1.0",
+  "description": "Reliability benchmark for verified math-problem generation systems.",
+  "license": "CC-BY-NC-4.0",
+  "type": "module",
+  "bin": {
+    "openmathbench": "src/index.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/openmath2/openmathbench.git"
+  },
+  "scripts": {
+    "bench": "node src/index.mjs",
+    "check": "node --check src/index.mjs",
+    "smoke": "node src/index.mjs --dry-run --only 9수02-03 --repeats 1 --out-dir reports/smoke"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
